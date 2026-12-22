@@ -66,7 +66,7 @@ I joined **QOS Technology** as a cybersecurity intern in April 2025 and moved in
 <!-- activity:start -->
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/github-mobile.svg">
-  <img src="./assets/github.svg" width="100%" alt="GitHub, 22 Dec 2025 – 21 Dec 2026 · Public repos 34 · Contributions 147 · Active days 34 · Streak (days) 1 · Best (days) 5">
+  <img src="./assets/github.svg" width="100%" alt="GitHub, 22 Dec 2025 – 21 Dec 2026 · Public repos 34 · Contributions 147 · Active days 35 · Streak (days) 1 · Best (days) 5">
 </picture>
 
 <sub>Top languages by public repository count, excluding forks · Shell (4) · JavaScript (3) · Jupyter Notebook (3) · CSS (2)</sub>

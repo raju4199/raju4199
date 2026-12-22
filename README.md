@@ -1,174 +1,82 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<div align="center">
+<a href="https://raju4199.github.io/"><img src="./assets/banner.svg" width="100%" alt="Raju Ranjan — Red Teamer and Offensive Security Researcher in Delhi, India"></a>
 
-<img src="./assets/header.svg" width="100%" alt="Raju Ranjan — Offensive Security"/>
+<p align="center">
+  <a href="https://raju4199.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/rajuranjann/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://profile.hackthebox.com/profile/019dc86e-029e-722d-af64-09ab5d5aeb0d">Hack The Box</a> &nbsp; · &nbsp;
+  <a href="https://tryhackme.com/p/raju4199">TryHackMe</a> &nbsp; · &nbsp;
+  <a href="https://medium.com/@Makishima_ShogO">Medium</a> &nbsp; · &nbsp;
+  <a href="mailto:rajuaryan033@gmail.com"><strong>Email</strong></a>
+</p>
 
-<br/>
+I’m **Raju Ranjan**, a red teamer based in Delhi. At **QOS Technology**, I test web and Android apps, APIs, Wi-Fi networks and internal infrastructure.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-raju4199.github.io-ff2d4b?style=for-the-badge&logo=gnometerminal&logoColor=white&labelColor=0a0a0c)](https://raju4199.github.io)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-rajuranjann-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0c)](https://www.linkedin.com/in/rajuranjann/)
-[![Hack The Box](https://img.shields.io/badge/HACK_THE_BOX-profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=0a0a0c)](https://profile.hackthebox.com/profile/019dc86e-029e-722d-af64-09ab5d5aeb0d)
-[![TryHackMe](https://img.shields.io/badge/TRYHACKME-raju4199-C11111?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0a0a0c)](https://tryhackme.com/p/raju4199)
-[![Medium](https://img.shields.io/badge/MEDIUM-write--ups-ffffff?style=for-the-badge&logo=medium&logoColor=white&labelColor=0a0a0c)](https://medium.com/@Makishima_ShogO)
-[![Email](https://img.shields.io/badge/EMAIL-say_hi-ff2d4b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0c)](mailto:rajuaryan033@gmail.com)
+**How far can one ordinary account take you?** That’s a question I like to start with. I follow the permissions across systems, show what’s at risk and help teams decide what to fix first.
 
-<img src="https://komarev.com/ghpvc/?username=raju4199&style=flat-square&color=ff2d4b&label=INTRUSIONS+DETECTED" alt="profile views"/>
+## Selected projects
 
-</div>
+<p align="center">
+  <a href="https://github.com/raju4199/LLM_Tools"><img src="./assets/work/llmscan.svg" width="390" alt="LLMScan — A Python CLI for testing language model endpoints"></a>
+  <a href="https://github.com/raju4199/AirSniffer"><img src="./assets/work/airsniffer.svg" width="390" alt="AirSniffer — Wi-Fi audits and reports in one Bash console"></a>
+  <a href="https://github.com/raju4199/WebSec-Suite"><img src="./assets/work/websec.svg" width="390" alt="WebSec Suite — One interface for multiple web security scanners"></a>
+  <a href="https://github.com/raju4199/web-vulnerabilities-modulation"><img src="./assets/work/webvuln.svg" width="390" alt="Web Vulns Lab — A hands-on companion to my web security paper"></a>
+  <a href="https://github.com/raju4199/Enhanced-Malware-Detection-using-LLM-"><img src="./assets/work/malware.svg" width="390" alt="Malware Detection — Classifying malware with a fine-tuned DistilBERT"></a>
+  <a href="https://github.com/raju4199/bugbounty-tools-raju"><img src="./assets/work/bugbounty.svg" width="390" alt="Bug Bounty Kit — My collection of scripts for web and API testing"></a>
+</p>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+## Research and writing
 
-> **I look at systems the way an attacker would, so teams can see how they break before someone else does.**
-> I explore the flaws behind how things are built, and research what it takes to secure the environment around them.
+My paper [**Web Based Vulnerabilities Modulation**](https://www.researchgate.net/publication/380350909_Web_based_Vulnerabilities_Modulation_A_Comprehensive_Study_on_Web_Vulnerabilities) explores how web vulnerabilities affect confidentiality, integrity and availability. I built a [companion lab](https://github.com/raju4199/web-vulnerabilities-modulation) so readers can see those effects for themselves.
 
-<!-- ═══════════════════════════ WHOAMI ═══════════════════════════ -->
-## `~$ whoami`
+### Latest articles
 
-<div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="whoami"/>
-</div>
+<!-- posts:start -->
+- `06 Dec 2026` &nbsp; <a href="https://raju4199.github.io/blog/android-pentesting-ssl-bypass/">Android Pentesting: Why SSL Bypass Is Your First Move and How to Master It</a>
+- `26 Oct 2026` &nbsp; <a href="https://raju4199.github.io/blog/agentic-ai-attack-map/">Hacking AI Agents: The Complete Attack Surface Map Every Security Team Needs</a>
+- `18 Oct 2026` &nbsp; <a href="https://raju4199.github.io/blog/how-wifi-endangers-the-automation-industry/">How Wi-Fi Puts the Automation Industry in Danger</a>
+<!-- posts:end -->
 
-<table>
-<tr>
-<td width="33%" valign="top">
+[All articles ↗](https://raju4199.github.io/blog/) &nbsp; · &nbsp; [RSS](https://raju4199.github.io/rss.xml)
 
-### 🎯 Attacker's-eye view
-Web and Android apps, Wi-Fi networks and internal infrastructure, tested the way a real adversary would: **from recon to proof of impact**.
+## Background
 
-</td>
-<td width="33%" valign="top">
+I joined **QOS Technology** as a cybersecurity intern in April 2025 and moved into an analyst role that June. I earned my B.E. in Computer Science and Engineering at **Chandigarh University** in 2024, specializing in information security. The university awarded me a gold medal for participating in the most hackathons.
 
-### 🧪 Research defenders can use
-I study the building blocks defenders rely on and turn what I find into **practical guidance**, starting with a published paper on web vulnerabilities.
+- **KAVACH 2023** · National grand finalist, top three teams
+- **Intel oneAPI × IIT Roorkee** · Fifth place
+- **Smart India Hackathon** · Second runner-up in qualifiers
+- **EC-Council** · Certified Ethical Hacker, CEH v12
 
-</td>
-<td width="33%" valign="top">
+<details>
+<summary><strong>Tools and technologies I use</strong></summary>
 
-### 🏆 Proven under pressure
-**CEH v12**, Grand Finalist at the **KAVACH** national hackathon, and a **Gold Medal** for academic excellence.
+| Area | Tools |
+| --- | --- |
+| Web and API security | Burp Suite, OWASP testing guides |
+| Android | Frida, MobSF |
+| Wireless and networks | Wireshark, Aircrack-ng, Bettercap |
+| Infrastructure | Kali Linux, Nmap, Nessus, Metasploit |
+| Development | Python, Bash, C++, JavaScript, React, Node.js |
+| Data and deployment | MongoDB, MySQL, Linux, Docker, Git, GitHub |
 
-</td>
-</tr>
-</table>
+</details>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+## GitHub activity
 
-<!-- ═══════════════════════════ ATTACK SURFACE ═══════════════════════════ -->
-## `~$ nmap -sV --script attack-surface raju`
+<!-- activity:start -->
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/github-mobile.svg">
+  <img src="./assets/github.svg" width="100%" alt="GitHub, 22 Dec 2025 – 21 Dec 2026 · Public repos 34 · Contributions 147 · Active days 34 · Streak (days) 1 · Best (days) 5">
+</picture>
 
-<table border="0">
-<tr>
-<td width="62%" valign="middle">
+<sub>Top languages by public repository count, excluding forks · Shell (4) · JavaScript (3) · Jupyter Notebook (3) · CSS (2)</sub>
+<!-- activity:end -->
 
-<img src="./assets/nmap.svg" width="100%" alt="attack surface scan"/>
+---
 
-</td>
-<td width="38%" valign="middle" align="center">
+<a href="mailto:rajuaryan033@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Let’s talk security — rajuaryan033@gmail.com"></a>
 
-<img src="./assets/radar.svg" width="250" alt="attack surface radar"/>
-
-</td>
-</tr>
-</table>
-
-### ⚔️ Arsenal
-
-<div align="center">
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=gnometerminal&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nessus](https://img.shields.io/badge/Nessus-00C176?style=for-the-badge&logo=tenable&logoColor=white)
-![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-E34F26?style=for-the-badge&logo=gnubash&logoColor=white)
-![Bettercap](https://img.shields.io/badge/Bettercap-111111?style=for-the-badge&logo=gnubash&logoColor=ff2d4b)
-![Frida](https://img.shields.io/badge/Frida-EF6456?style=for-the-badge&logo=android&logoColor=white)
-![MobSF](https://img.shields.io/badge/MobSF-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python,bash,cpp,js,react,nodejs,mongodb,mysql,linux,kali,docker,git,github&perline=13" alt="dev stack"/>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<!-- ═══════════════════════════ CAREER ═══════════════════════════ -->
-## `~$ cat ~/.history/career.log`
-
-<div align="center">
-<img src="./assets/career.svg" width="100%" alt="career log"/>
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
-## `~$ ls -la ~/projects --featured`
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/raju4199/LLM_Tools"><img src="./assets/proj_llmscan.svg" width="100%" alt="LLMScan"/></a></td>
-<td width="50%"><a href="https://github.com/raju4199/AirSniffer"><img src="./assets/proj_airsniffer.svg" width="100%" alt="Airsniffer"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/raju4199/WebSec-Suite"><img src="./assets/proj_websec.svg" width="100%" alt="WebSec-Suite"/></a></td>
-<td width="50%"><a href="https://github.com/raju4199/web-vulnerabilities-modulation"><img src="./assets/proj_webvuln.svg" width="100%" alt="Web Vulnerabilities Modulation"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/raju4199/Enhanced-Malware-Detection-using-LLM-"><img src="./assets/proj_malware.svg" width="100%" alt="Malware Detection using LLMs"/></a></td>
-<td width="50%"><a href="https://github.com/raju4199/bugbounty-tools-raju"><img src="./assets/proj_bugbounty.svg" width="100%" alt="Bug Bounty Toolkit"/></a></td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<!-- ═══════════════════════════ ACHIEVEMENTS ═══════════════════════════ -->
-## `~$ ./achievements --list`
-
-<div align="center">
-<img src="./assets/achievements.svg" width="100%" alt="achievements"/>
-
-<sub>📄 Published paper → <a href="https://www.researchgate.net/publication/380350909_Web_based_Vulnerabilities_Modulation_A_Comprehensive_Study_on_Web_Vulnerabilities">ResearchGate: Web Based Vulnerabilities Modulation</a></sub>
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<!-- ═══════════════════════════ NOW ═══════════════════════════ -->
-## `~$ cat /proc/now`
-
-<div align="center">
-<img src="./assets/now.svg" width="100%" alt="status now"/>
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
-## `~$ git log --stat`
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=raju4199&theme=github_dark" height="165" alt="GitHub stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=raju4199&theme=github_dark" height="165" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=raju4199&hide_border=true&background=0a0a0c&ring=ff2d4b&fire=ff2d4b&currStreakLabel=ff2d4b&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Contribution streak"/>
-
-<br/><br/>
-
-<img src="./assets/activity.svg" width="100%" alt="Intrusion activity log"/>
-
-</div>
-
-<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
-## `~$ ./connect.sh`
-
-<div align="center">
-
-<img src="./assets/connect.svg" width="100%" alt="connect"/>
-
-<br/><br/>
-
-<img src="./assets/footer.svg" width="100%" alt="logout"/>
-
-</div>
+<p align="center">
+  Open to pentests, bug bounty collaborations and research. <a href="https://www.linkedin.com/in/rajuranjann/">Find me on LinkedIn</a>.<br><br>
+  <img src="https://komarev.com/ghpvc/?username=raju4199&amp;style=flat-square&amp;color=bd1234&amp;label=PROFILE+VIEWS" alt="Profile views">
+</p>

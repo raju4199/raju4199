@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="210" viewBox="0 0 540 210" role="img" aria-labelledby="title">
+<title id="title">Web Vulns Lab — A hands-on companion to my web security paper.</title>
+<defs>
+  <radialGradient id="halo" cx=".83" cy=".55" r=".56">
+    <stop stop-color="#4b091e"/><stop offset=".72" stop-color="#130c15"/><stop offset="1" stop-color="#090a10"/>
+  </radialGradient>
+  <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="1" fill="#e75c6f" opacity=".32"/>
+  </pattern>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes scan {0%,100% {transform:translateY(-20px);opacity:.2} 50% {transform:translateY(51px);opacity:1}}
+      .scan {animation:scan 4s ease-in-out infinite}
+    }
+  </style>
+</defs>
+<rect width="538" height="208" rx="14" x="1" y="1" fill="url(#halo)" stroke="#432330" stroke-width="2"/>
+<path d="M375 2H526Q538 2 538 14V196Q538 208 526 208H311Z" fill="url(#grid)"/>
+<g transform="translate(441 110)">
+<g stroke-linejoin="round">
+  <path d="M0-65l57 21v40Q54 37 0 70Q-54 37-57-4v-40Z" fill="#360c1f" stroke="#ff2847" stroke-width="3"/>
+  <path d="M0-54l46 17v33Q43 30 0 57Z" fill="#b7062d"/>
+  <path d="M0-54l-46 17v33Q-43 30 0 57" fill="none" stroke="#e61337" stroke-width="2"/>
+  <path d="M-16-17l-16 16 16 16M16-17l16 16-16 16M6-24L-6 22" fill="none" stroke-width="5" stroke="#ffeae3"/>
+  <path class="scan" d="M-67-15H67" stroke="#ff6e6e" stroke-width="3"/>
+</g>
+</g>
+<path d="M495 24h20v20m0-20-20 20" fill="none" stroke="#ffc4c1" stroke-width="3"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="27" y="43" font-size="18" font-weight="bold" letter-spacing="1.6" fill="#ff475e">04 / RESEARCH</text>
+  <text x="25" y="100" font-weight="bold" letter-spacing="-1.3" font-size="42" fill="#fff6ee">Web Vulns Lab</text>
+  <text x="27" y="144" font-size="24" fill="#d1cbd2">A hands-on companion to<tspan x="27" dy="32">my web security paper.</tspan></text>
+</g>
+</svg>

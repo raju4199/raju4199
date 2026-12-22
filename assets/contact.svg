@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="Let's talk security. Email Raju Ranjan.">
+<defs>
+  <linearGradient id="sky" x2=".95" y2=".25">
+    <stop stop-color="#090a10"/><stop offset=".52" stop-color="#170c16"/><stop offset="1" stop-color="#850925"/>
+  </linearGradient>
+  <linearGradient id="ink">
+    <stop offset=".26" stop-color="#090a10"/><stop offset=".75" stop-color="#090a10" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0" y2="1">
+    <stop stop-color="#ff7654"/><stop offset=".45" stop-color="#ff243b"/><stop offset="1" stop-color="#c40e37"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1200" height="180" rx="16"/></clipPath>
+  <style>
+    @keyframes wind {to {transform:translate(-98px,4px)}}
+    @media (prefers-reduced-motion:no-preference) {.wind {animation:wind 12s ease-in-out alternate infinite}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="180" fill="url(#sky)"/>
+<circle cx="946" cy="111" r="89" fill="url(#sun)"/>
+<g class="wind" fill="#54081c">
+  <path d="M720 62l203-13-45 7 81-1-121 9zM965 81l200-12-34 6 88 1-190 8zM780 104l111-8-21 6z"/>
+</g>
+<g fill="none" stroke="#fa2044" opacity=".65">
+  <path d="M265 130q123 -100 238 -40t210 -12t247 5t270 -75"/>
+  <path d="M265 134q123 -97 238 -40t210 -15t247 9t270 -75"/>
+  <path d="M265 138q123 -94 238 -40t210 -18t247 13t270 -75"/>
+  <path d="M265 142q123 -91 238 -40t210 -21t247 17t270 -75"/>
+  <path d="M265 146q123 -88 238 -40t210 -24t247 21t270 -75"/>
+  <path d="M265 150q123 -85 238 -40t210 -27t247 25t270 -75"/>
+  <path d="M265 154q123 -82 238 -40t210 -30t247 29t270 -75"/>
+  <path d="M265 158q123 -79 238 -40t210 -33t247 33t270 -75"/>
+  <path d="M265 162q123 -76 238 -40t210 -36t247 37t270 -75"/>
+  <path d="M265 166q123 -73 238 -40t210 -39t247 41t270 -75"/>
+  <path d="M265 170q123 -70 238 -40t210 -42t247 45t270 -75"/>
+  <path d="M265 174q123 -67 238 -40t210 -45t247 49t270 -75"/>
+  <path d="M265 178q123 -64 238 -40t210 -48t247 53t270 -75"/>
+  <path d="M265 182q123 -61 238 -40t210 -51t247 57t270 -75"/>
+  <path d="M265 186q123 -58 238 -40t210 -54t247 61t270 -75"/>
+  <path d="M265 190q123 -55 238 -40t210 -57t247 65t270 -75"/>
+  <path d="M265 194q123 -52 238 -40t210 -60t247 69t270 -75"/>
+  <path d="M265 198q123 -49 238 -40t210 -63t247 73t270 -75"/>
+  <path d="M265 202q123 -46 238 -40t210 -66t247 77t270 -75"/>
+  <path d="M265 206q123 -43 238 -40t210 -69t247 81t270 -75"/>
+</g>
+<g fill="#080a12" transform="translate(946 150) scale(1.65) translate(-567 -368)">
+  <path fill-rule="evenodd" d="M533 398v-9h4v-48h-3v-5h5v-7h5v-4h13v-4h19v4h13v4h5v7h5v5h-3v48h4v9zM553 398v-32a13.5 15 0 0 1 27 0v32z"/>
+  <path stroke="#771325" d="M543 339h46m-45 9v29m45-29v29"/>
+</g>
+<path fill="#080a12" d="M0 112l440 1 161 37 40-5 101 21 94-12 62 3 25 13 35 1 25-7 31-20 43 8 28-21 17 1 98-38v86H0z"/>
+<rect width="1200" height="180" fill="url(#ink)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="46" y="85" font-size="62" font-weight="bold" letter-spacing="-2" fill="#fff6ee">Let’s talk security</text>
+  <path d="M560 47h36v36m0-36-38 38" fill="none" stroke="#ff2c4b" stroke-width="7"/>
+  <text x="50" y="137" font-size="32" letter-spacing="1.5" fill="#ffc1c8">rajuaryan033@gmail.com</text>
+</g>
+</g>
+</svg>

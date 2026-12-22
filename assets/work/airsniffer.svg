@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="210" viewBox="0 0 540 210" role="img" aria-labelledby="title">
+<title id="title">AirSniffer — Wi-Fi audits and reports in one Bash console.</title>
+<defs>
+  <radialGradient id="halo" cx=".83" cy=".55" r=".56">
+    <stop stop-color="#4b091e"/><stop offset=".72" stop-color="#130c15"/><stop offset="1" stop-color="#090a10"/>
+  </radialGradient>
+  <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="1" fill="#e75c6f" opacity=".32"/>
+  </pattern>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes ping {0% {transform:scale(.46);opacity:1} 100% {transform:scale(1.22);opacity:0}}
+      .ping {animation:ping 2.6s ease-out infinite}
+    }
+  </style>
+</defs>
+<rect width="538" height="208" rx="14" x="1" y="1" fill="url(#halo)" stroke="#432330" stroke-width="2"/>
+<path d="M375 2H526Q538 2 538 14V196Q538 208 526 208H311Z" fill="url(#grid)"/>
+<g transform="translate(441 110)">
+<g fill="none" stroke="#ff3852" stroke-width="3" >
+  <circle class="ping" r="64" opacity=".45" stroke-width="2"/>
+  <circle r="47" stroke-dasharray="92 14 2 40"/>
+  <circle r="30" stroke-dasharray="59 9 1 25"/>
+  <path fill="#270d1c" d="M0 0l-14 76h28z"/>
+  <path d="M-4 22l12 22-20 20 21 0-16-20L4 22" stroke-width="2"/>
+  <path fill="#bc092d" d="M-50 7Q0 76 50 7Q0 47-50 7Z"/>
+  <path d="M-50 7L0-10 50 7M0-10V28"/>
+  <circle cy="-10" r="6" fill="#fff1e4"/>
+</g>
+</g>
+<path d="M495 24h20v20m0-20-20 20" fill="none" stroke="#ffc4c1" stroke-width="3"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="27" y="43" font-size="18" font-weight="bold" letter-spacing="1.6" fill="#ff475e">02 / WIRELESS</text>
+  <text x="25" y="100" font-weight="bold" letter-spacing="-1.3" font-size="42" fill="#fff6ee">AirSniffer</text>
+  <text x="27" y="144" font-size="24" fill="#d1cbd2">Wi-Fi audits and reports<tspan x="27" dy="32">in one Bash console.</tspan></text>
+</g>
+</svg>
